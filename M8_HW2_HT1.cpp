@@ -60,8 +60,7 @@ class Link :public DecoratedText {
 public:
     explicit Link(Text* text) :DecoratedText(text) {}
     void render(const std::string link, const std::string& data) const {
-        std::cout << "<a href=";
-        std::cout<< link << ">";
+        std::cout << "<a href="<< link << ">";
         text_->render(data);
         std::cout << "</a>";
     }
